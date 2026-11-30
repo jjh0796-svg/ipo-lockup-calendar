@@ -1,14 +1,5 @@
 [
  {
-  "company": "엠에스바이오",
-  "listing_date": "2026-10-22",
-  "period": "1개월",
-  "release_date": "2026-11-22",
-  "tradable_date": "2026-11-23",
-  "ratio_pct": 3.66,
-  "shares": 996974
- },
- {
   "company": "디티에스",
   "listing_date": "2026-10-23",
   "period": "1개월",
@@ -216,6 +207,15 @@
   "shares": 10631535
  },
  {
+  "company": "유캐스트",
+  "listing_date": "2026-11-30",
+  "period": "15일",
+  "release_date": "2026-12-15",
+  "tradable_date": "2026-12-15",
+  "ratio_pct": 3.99,
+  "shares": 234748
+ },
+ {
   "company": "영광와이케이엠씨",
   "listing_date": "2026-11-16",
   "period": "1개월",
@@ -340,6 +340,15 @@
   "tradable_date": "2026-12-30",
   "ratio_pct": 21.47,
   "shares": 1450000
+ },
+ {
+  "company": "유캐스트",
+  "listing_date": "2026-11-30",
+  "period": "1개월",
+  "release_date": "2026-12-30",
+  "tradable_date": "2026-12-30",
+  "ratio_pct": 7.97,
+  "shares": 469481
  },
  {
   "company": "크리에이츠",
@@ -549,6 +558,15 @@
   "shares": 1206716
  },
  {
+  "company": "유캐스트",
+  "listing_date": "2026-11-30",
+  "period": "2개월",
+  "release_date": "2027-01-30",
+  "tradable_date": "2027-02-01",
+  "ratio_pct": 9.86,
+  "shares": 580845
+ },
+ {
   "company": "크리에이츠",
   "listing_date": "2026-10-30",
   "period": "3개월",
@@ -700,6 +718,15 @@
   "tradable_date": "2027-02-24",
   "ratio_pct": 0.46,
   "shares": 26282
+ },
+ {
+  "company": "유캐스트",
+  "listing_date": "2026-11-30",
+  "period": "3개월",
+  "release_date": "2027-02-28",
+  "tradable_date": "2027-03-01",
+  "ratio_pct": 7.71,
+  "shares": 454094
  },
  {
   "company": "엔에이치스팩34호",
@@ -943,5 +970,14 @@
   "tradable_date": "2027-05-20",
   "ratio_pct": 10.95,
   "shares": 1941856
+ },
+ {
+  "company": "유캐스트",
+  "listing_date": "2026-11-30",
+  "period": "6개월",
+  "release_date": "2027-05-30",
+  "tradable_date": "2027-05-31",
+  "ratio_pct": 5.71,
+  "shares": 336357
  }
 ]
