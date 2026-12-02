@@ -1,32 +1,5 @@
 [
  {
-  "company": "니어스랩",
-  "listing_date": "2026-08-24",
-  "period": "3개월",
-  "release_date": "2026-11-24",
-  "tradable_date": "2026-11-24",
-  "ratio_pct": 13.96,
-  "shares": 806301
- },
- {
-  "company": "동원파츠",
-  "listing_date": "2026-11-10",
-  "period": "15일",
-  "release_date": "2026-11-25",
-  "tradable_date": "2026-11-25",
-  "ratio_pct": 5.16,
-  "shares": 478593
- },
- {
-  "company": "해치텍",
-  "listing_date": "2026-08-25",
-  "period": "3개월",
-  "release_date": "2026-11-25",
-  "tradable_date": "2026-11-25",
-  "ratio_pct": 2.85,
-  "shares": 156673
- },
- {
   "company": "바로팜",
   "listing_date": "2026-11-11",
   "period": "15일",
@@ -970,5 +943,14 @@
   "tradable_date": "2027-05-31",
   "ratio_pct": 5.71,
   "shares": 336357
+ },
+ {
+  "company": "신영해피투모로우제12호스팩",
+  "listing_date": "2026-12-03",
+  "period": "6개월",
+  "release_date": "2027-06-03",
+  "tradable_date": "2027-06-03",
+  "ratio_pct": 11.63,
+  "shares": 739461
  }
 ]
