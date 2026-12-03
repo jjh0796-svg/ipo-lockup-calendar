@@ -1,14 +1,5 @@
 [
  {
-  "company": "바로팜",
-  "listing_date": "2026-11-11",
-  "period": "15일",
-  "release_date": "2026-11-26",
-  "tradable_date": "2026-11-26",
-  "ratio_pct": 0.04,
-  "shares": 5360
- },
- {
   "company": "넥스아이",
   "listing_date": "2026-11-12",
   "period": "15일",
