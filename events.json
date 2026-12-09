@@ -1,23 +1,5 @@
 [
  {
-  "company": "브릴스",
-  "listing_date": "2026-10-01",
-  "period": "2개월",
-  "release_date": "2026-12-01",
-  "tradable_date": "2026-12-01",
-  "ratio_pct": 6.84,
-  "shares": 777017
- },
- {
-  "company": "영광와이케이엠씨",
-  "listing_date": "2026-11-16",
-  "period": "15일",
-  "release_date": "2026-12-01",
-  "tradable_date": "2026-12-01",
-  "ratio_pct": 5.46,
-  "shares": 789085
- },
- {
   "company": "옵토닉스",
   "listing_date": "2026-11-17",
   "period": "15일",
