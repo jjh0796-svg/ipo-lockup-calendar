@@ -1,23 +1,5 @@
 [
  {
-  "company": "래블업",
-  "listing_date": "2026-11-03",
-  "period": "1개월",
-  "release_date": "2026-12-03",
-  "tradable_date": "2026-12-03",
-  "ratio_pct": 5.19,
-  "shares": 754678
- },
- {
-  "company": "에이엘로봇",
-  "listing_date": "2026-11-18",
-  "period": "15일",
-  "release_date": "2026-12-03",
-  "tradable_date": "2026-12-03",
-  "ratio_pct": 2.24,
-  "shares": 269294
- },
- {
   "company": "스카이랩스",
   "listing_date": "2026-09-04",
   "period": "3개월",
@@ -189,6 +171,15 @@
   "shares": 4537926
  },
  {
+  "company": "엔키화이트햇",
+  "listing_date": "2026-12-11",
+  "period": "15일",
+  "release_date": "2026-12-26",
+  "tradable_date": "2026-12-28",
+  "ratio_pct": 3.44,
+  "shares": 364904
+ },
+ {
   "company": "티앤이코리아",
   "listing_date": "2026-10-29",
   "period": "2개월",
@@ -313,6 +304,15 @@
   "tradable_date": "2027-01-11",
   "ratio_pct": 2.99,
   "shares": 277056
+ },
+ {
+  "company": "엔키화이트햇",
+  "listing_date": "2026-12-11",
+  "period": "1개월",
+  "release_date": "2027-01-11",
+  "tradable_date": "2027-01-11",
+  "ratio_pct": 10.2,
+  "shares": 1080954
  },
  {
   "company": "바로팜",
@@ -630,6 +630,15 @@
   "shares": 550000
  },
  {
+  "company": "엔키화이트햇",
+  "listing_date": "2026-12-11",
+  "period": "3개월",
+  "release_date": "2027-03-11",
+  "tradable_date": "2027-03-11",
+  "ratio_pct": 8.66,
+  "shares": 917131
+ },
+ {
   "company": "한국제17호스팩",
   "listing_date": "2026-09-22",
   "period": "6개월",
@@ -880,5 +889,14 @@
   "tradable_date": "2027-06-03",
   "ratio_pct": 11.63,
   "shares": 739461
+ },
+ {
+  "company": "엔키화이트햇",
+  "listing_date": "2026-12-11",
+  "period": "6개월",
+  "release_date": "2027-06-11",
+  "tradable_date": "2027-06-11",
+  "ratio_pct": 2.33,
+  "shares": 246970
  }
 ]
