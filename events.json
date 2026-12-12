@@ -1,23 +1,5 @@
 [
  {
-  "company": "스카이랩스",
-  "listing_date": "2026-09-04",
-  "period": "3개월",
-  "release_date": "2026-12-04",
-  "tradable_date": "2026-12-04",
-  "ratio_pct": 22.24,
-  "shares": 4167846
- },
- {
-  "company": "이에스티",
-  "listing_date": "2026-11-04",
-  "period": "1개월",
-  "release_date": "2026-12-04",
-  "tradable_date": "2026-12-04",
-  "ratio_pct": 7.59,
-  "shares": 1056600
- },
- {
   "company": "대신밸런스제20호스팩",
   "listing_date": "2026-06-05",
   "period": "6개월",
