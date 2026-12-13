@@ -1,23 +1,5 @@
 [
  {
-  "company": "대신밸런스제20호스팩",
-  "listing_date": "2026-06-05",
-  "period": "6개월",
-  "release_date": "2026-12-05",
-  "tradable_date": "2026-12-07",
-  "ratio_pct": 13.55,
-  "shares": 913424
- },
- {
-  "company": "하나에어로다이내믹스",
-  "listing_date": "2026-11-20",
-  "period": "15일",
-  "release_date": "2026-12-05",
-  "tradable_date": "2026-12-07",
-  "ratio_pct": 9.56,
-  "shares": 1694200
- },
- {
   "company": "피스피스스튜디오",
   "listing_date": "2026-06-08",
   "period": "6개월",
