@@ -862,5 +862,14 @@
   "tradable_date": "2027-06-11",
   "ratio_pct": 2.33,
   "shares": 246970
+ },
+ {
+  "company": "우리투자제1호스팩",
+  "listing_date": "2026-12-14",
+  "period": "6개월",
+  "release_date": "2027-06-14",
+  "tradable_date": "2027-06-14",
+  "ratio_pct": 5.11,
+  "shares": 350000
  }
 ]
