@@ -1,23 +1,5 @@
 [
  {
-  "company": "동원파츠",
-  "listing_date": "2026-11-10",
-  "period": "1개월",
-  "release_date": "2026-12-10",
-  "tradable_date": "2026-12-10",
-  "ratio_pct": 6.73,
-  "shares": 624030
- },
- {
-  "company": "엔에이치스팩34호",
-  "listing_date": "2026-09-10",
-  "period": "3개월",
-  "release_date": "2026-12-10",
-  "tradable_date": "2026-12-10",
-  "ratio_pct": 3.87,
-  "shares": 350000
- },
- {
   "company": "바로팜",
   "listing_date": "2026-11-11",
   "period": "1개월",
@@ -234,6 +216,15 @@
   "shares": 1004876
  },
  {
+  "company": "다비오",
+  "listing_date": "2026-12-18",
+  "period": "15일",
+  "release_date": "2027-01-02",
+  "tradable_date": "2027-01-04",
+  "ratio_pct": 0.04,
+  "shares": 3000
+ },
+ {
   "company": "이에스티",
   "listing_date": "2026-11-04",
   "period": "2개월",
@@ -331,6 +322,15 @@
   "tradable_date": "2027-01-18",
   "ratio_pct": 1.27,
   "shares": 121233
+ },
+ {
+  "company": "다비오",
+  "listing_date": "2026-12-18",
+  "period": "1개월",
+  "release_date": "2027-01-18",
+  "tradable_date": "2027-01-18",
+  "ratio_pct": 11.06,
+  "shares": 928794
  },
  {
   "company": "에이엘로봇",
@@ -513,6 +513,15 @@
   "shares": 224250
  },
  {
+  "company": "다비오",
+  "listing_date": "2026-12-18",
+  "period": "2개월",
+  "release_date": "2027-02-18",
+  "tradable_date": "2027-02-18",
+  "ratio_pct": 12.49,
+  "shares": 1048451
+ },
+ {
   "company": "에이엘로봇",
   "listing_date": "2026-11-18",
   "period": "3개월",
@@ -592,6 +601,15 @@
   "tradable_date": "2027-03-11",
   "ratio_pct": 8.66,
   "shares": 917131
+ },
+ {
+  "company": "다비오",
+  "listing_date": "2026-12-18",
+  "period": "3개월",
+  "release_date": "2027-03-18",
+  "tradable_date": "2027-03-18",
+  "ratio_pct": 11.62,
+  "shares": 975879
  },
  {
   "company": "한국제17호스팩",
