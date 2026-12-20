@@ -1,14 +1,5 @@
 [
  {
-  "company": "넥스아이",
-  "listing_date": "2026-11-12",
-  "period": "1개월",
-  "release_date": "2026-12-12",
-  "tradable_date": "2026-12-14",
-  "ratio_pct": 23.23,
-  "shares": 10631535
- },
- {
   "company": "유캐스트",
   "listing_date": "2026-11-30",
   "period": "15일",
