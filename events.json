@@ -342,6 +342,15 @@
   "shares": 157856
  },
  {
+  "company": "인터엑스",
+  "listing_date": "2026-12-21",
+  "period": "1개월",
+  "release_date": "2027-01-21",
+  "tradable_date": "2027-01-21",
+  "ratio_pct": 11.0,
+  "shares": 1539802
+ },
+ {
   "company": "엠에스바이오",
   "listing_date": "2026-10-22",
   "period": "3개월",
@@ -540,6 +549,15 @@
   "shares": 529557
  },
  {
+  "company": "인터엑스",
+  "listing_date": "2026-12-21",
+  "period": "2개월",
+  "release_date": "2027-02-21",
+  "tradable_date": "2027-02-22",
+  "ratio_pct": 7.64,
+  "shares": 1069824
+ },
+ {
   "company": "엠비디",
   "listing_date": "2026-11-24",
   "period": "3개월",
@@ -592,6 +610,15 @@
   "tradable_date": "2027-03-18",
   "ratio_pct": 11.62,
   "shares": 975879
+ },
+ {
+  "company": "인터엑스",
+  "listing_date": "2026-12-21",
+  "period": "3개월",
+  "release_date": "2027-03-21",
+  "tradable_date": "2027-03-22",
+  "ratio_pct": 12.26,
+  "shares": 1715701
  },
  {
   "company": "한국제17호스팩",
@@ -862,5 +889,14 @@
   "tradable_date": "2027-06-14",
   "ratio_pct": 5.11,
   "shares": 350000
+ },
+ {
+  "company": "인터엑스",
+  "listing_date": "2026-12-21",
+  "period": "6개월",
+  "release_date": "2027-06-21",
+  "tradable_date": "2027-06-21",
+  "ratio_pct": 0.87,
+  "shares": 122000
  }
 ]
