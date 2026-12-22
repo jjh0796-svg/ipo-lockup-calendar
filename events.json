@@ -216,6 +216,15 @@
   "shares": 544448
  },
  {
+  "company": "데스틴파워",
+  "listing_date": "2026-12-22",
+  "period": "15일",
+  "release_date": "2027-01-06",
+  "tradable_date": "2027-01-06",
+  "ratio_pct": 2.88,
+  "shares": 414610
+ },
+ {
   "company": "레몬헬스케어",
   "listing_date": "2026-07-06",
   "period": "6개월",
@@ -358,6 +367,15 @@
   "tradable_date": "2027-01-22",
   "ratio_pct": 22.89,
   "shares": 6226525
+ },
+ {
+  "company": "데스틴파워",
+  "listing_date": "2026-12-22",
+  "period": "1개월",
+  "release_date": "2027-01-22",
+  "tradable_date": "2027-01-22",
+  "ratio_pct": 10.4,
+  "shares": 1495084
  },
  {
   "company": "디티에스",
@@ -558,6 +576,15 @@
   "shares": 1069824
  },
  {
+  "company": "데스틴파워",
+  "listing_date": "2026-12-22",
+  "period": "2개월",
+  "release_date": "2027-02-22",
+  "tradable_date": "2027-02-22",
+  "ratio_pct": 16.81,
+  "shares": 2416145
+ },
+ {
   "company": "엠비디",
   "listing_date": "2026-11-24",
   "period": "3개월",
@@ -628,6 +655,15 @@
   "tradable_date": "2027-03-22",
   "ratio_pct": 19.53,
   "shares": 1700000
+ },
+ {
+  "company": "데스틴파워",
+  "listing_date": "2026-12-22",
+  "period": "3개월",
+  "release_date": "2027-03-22",
+  "tradable_date": "2027-03-22",
+  "ratio_pct": 7.83,
+  "shares": 1124402
  },
  {
   "company": "케이비제34호스팩",
@@ -898,5 +934,14 @@
   "tradable_date": "2027-06-21",
   "ratio_pct": 0.87,
   "shares": 122000
+ },
+ {
+  "company": "데스틴파워",
+  "listing_date": "2026-12-22",
+  "period": "6개월",
+  "release_date": "2027-06-22",
+  "tradable_date": "2027-06-22",
+  "ratio_pct": 1.73,
+  "shares": 248359
  }
 ]
