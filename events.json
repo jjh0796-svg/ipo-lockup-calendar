@@ -1,14 +1,5 @@
 [
  {
-  "company": "유캐스트",
-  "listing_date": "2026-11-30",
-  "period": "15일",
-  "release_date": "2026-12-15",
-  "tradable_date": "2026-12-15",
-  "ratio_pct": 3.99,
-  "shares": 234748
- },
- {
   "company": "영광와이케이엠씨",
   "listing_date": "2026-11-16",
   "period": "1개월",
@@ -232,6 +223,15 @@
   "tradable_date": "2027-01-06",
   "ratio_pct": 2.22,
   "shares": 296514
+ },
+ {
+  "company": "엠디에스코리아",
+  "listing_date": "2026-12-23",
+  "period": "15일",
+  "release_date": "2027-01-07",
+  "tradable_date": "2027-01-07",
+  "ratio_pct": 0.36,
+  "shares": 25745
  },
  {
   "company": "동원파츠",
@@ -684,6 +684,15 @@
   "shares": 1620882
  },
  {
+  "company": "엠디에스코리아",
+  "listing_date": "2026-12-23",
+  "period": "3개월",
+  "release_date": "2027-03-23",
+  "tradable_date": "2027-03-23",
+  "ratio_pct": 0.02,
+  "shares": 1550
+ },
+ {
   "company": "빅웨이브로보틱스",
   "listing_date": "2026-09-29",
   "period": "6개월",
@@ -943,5 +952,14 @@
   "tradable_date": "2027-06-22",
   "ratio_pct": 1.73,
   "shares": 248359
+ },
+ {
+  "company": "엠디에스코리아",
+  "listing_date": "2026-12-23",
+  "period": "6개월",
+  "release_date": "2027-06-23",
+  "tradable_date": "2027-06-23",
+  "ratio_pct": 10.39,
+  "shares": 734584
  }
 ]
