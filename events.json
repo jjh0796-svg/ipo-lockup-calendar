@@ -1,14 +1,5 @@
 [
  {
-  "company": "영광와이케이엠씨",
-  "listing_date": "2026-11-16",
-  "period": "1개월",
-  "release_date": "2026-12-16",
-  "tradable_date": "2026-12-16",
-  "ratio_pct": 12.52,
-  "shares": 1810204
- },
- {
   "company": "옵토닉스",
   "listing_date": "2026-11-17",
   "period": "1개월",
@@ -387,6 +378,15 @@
   "shares": 1150712
  },
  {
+  "company": "제논",
+  "listing_date": "2026-12-24",
+  "period": "1개월",
+  "release_date": "2027-01-24",
+  "tradable_date": "2027-01-25",
+  "ratio_pct": 10.89,
+  "shares": 1513974
+ },
+ {
   "company": "엠비디",
   "listing_date": "2026-11-24",
   "period": "2개월",
@@ -691,6 +691,15 @@
   "tradable_date": "2027-03-23",
   "ratio_pct": 0.02,
   "shares": 1550
+ },
+ {
+  "company": "제논",
+  "listing_date": "2026-12-24",
+  "period": "3개월",
+  "release_date": "2027-03-24",
+  "tradable_date": "2027-03-24",
+  "ratio_pct": 5.05,
+  "shares": 701646
  },
  {
   "company": "빅웨이브로보틱스",
