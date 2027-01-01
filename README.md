@@ -5,7 +5,7 @@
 **구글캘린더 구독**: 캘린더 → 다른 캘린더 추가 → URL로 추가 →
 `https://raw.githubusercontent.com/jjh0796-svg/ipo-lockup-calendar/main/lockup.ics`
 
-_마지막 갱신: 2026-12-31 10:55 KST_
+_마지막 갱신: 2027-01-01 11:06 KST_
 
 ## 향후 30일 해제 일정
 
